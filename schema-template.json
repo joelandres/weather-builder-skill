@@ -1,0 +1,9 @@
+{
+  "city": "string",
+  "temp_C": "number",
+  "temp_F": "number",
+  "condition": "string",
+  "humidity": "number",
+  "wind_kmph": "number",
+  "observation_time": "string"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "weather-builder-skill",
+  "version": "0.1.0",
+  "description": "A tiny CLI to fetch weather for a city (skill workspace)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.16.1",
+    "dotenv": "^17.4.2"
+  }
+}
